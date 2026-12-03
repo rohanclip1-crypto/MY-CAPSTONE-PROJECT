@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RR Realtors</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #142b49;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #203e63;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .home {
+            background-color: #dce8f5;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .home h2 {
+            color: #142b49;
+            font-size: 32px;
+        }
+
+        .home p {
+            font-size: 17px;
+        }
+
+        .btn {
+            background-color: #142b49;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .container {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .property-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 15px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+        }
+
+        .card h3 {
+            color: #142b49;
+        }
+
+        .filter-buttons {
+            margin: 20px;
+        }
+
+        .filter-buttons button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            background-color: #203e63;
+            color: white;
+            border: none;
+        }
+
+        .about {
+            background-color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .contact {
+            background-color: #dce8f5;
+            padding: 30px;
+            text-align: center;
+        }
+
+        input, textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 8px;
+            border: 1px solid gray;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        footer {
+            background-color: #142b49;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .card {
+                width: 90%;
+            }
+
+            input, textarea {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>RR REALTORS</h1>
+        <p>Your Trusted Property Partner</p>
+    </header>
+
+    <!-- Navigation -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <h2>Find Your Dream Property</h2>
+
+        <p>
+            We help you find the right property
+            in Sohna and Gurugram.
+        </p>
+
+        <a href="#properties" class="btn">
+            View Properties
+        </a>
+
+    </section>
+
+    <!-- Properties Section -->
+
+    <section class="container" id="properties">
+
+        <h2>Our Properties</h2>
+
+        <p>Choose a property according to your needs.</p>
+
+        <!-- Filter Buttons -->
+
+        <div class="filter-buttons">
+
+            <button onclick="showProperties('all')">
+                All
+            </button>
+
+            <button onclick="showProperties('land')">
+                Land
+            </button>
+
+            <button onclick="showProperties('plot')">
+                Plots
+            </button>
+
+            <button onclick="showProperties('commercial')">
+                Commercial
+            </button>
+
+        </div>
+
+        <div class="property-list">
+
+            <!-- Property 1 -->
+
+            <div class="card land">
+
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600"
+                alt="Agricultural Land">
+
+                <h3>Agricultural Land</h3>
+
+                <p>Location: Sohna</p>
+
+                <p>Price: Contact for Price</p>
+
+                <button class="btn" onclick="contactUs()">
+                    Enquire Now
+                </button>
+
+            </div>
+
+            <!-- Property 2 -->
+
+            <div class="card plot">
+
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600"
+                alt="Residential Plot">
+
+                <h3>Residential Plot</h3>
+
+                <p>Location: Gurugram</p>
+
+                <p>Price: Contact for Price</p>
+
+                <button class="btn" onclick="contactUs()">
+                    Enquire Now
+                </button>
+
+            </div>
+
+            <!-- Property 3 -->
+
+            <div class="card commercial">
+
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+                alt="Commercial Property">
+
+                <h3>Commercial Property</h3>
+
+                <p>Location: Sohna Road</p>
+
+                <p>Price: Contact for Price</p>
+
+                <button class="btn" onclick="contactUs()">
+                    Enquire Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2>About RR Realtors</h2>
+
+        <p>
+            RR Realtors is a property consulting service
+            based in Sohna and Gurugram.
+
+            We help people find agricultural land,
+            residential plots and commercial properties.
+
+            Our aim is to provide simple and helpful
+            property information to customers.
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>For property details, send us your enquiry.</p>
+
+        <form onsubmit="sendMessage(event)">
+
+            <input type="text"
+            id="name"
+            placeholder="Enter Your Name"
+            required>
+
+            <br>
+
+            <input type="email"
+            id="email"
+            placeholder="Enter Your Email"
+            required>
+
+            <br>
+
+            <textarea id="message"
+            placeholder="Write Your Message"
+            required></textarea>
+
+            <br>
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>RR REALTORS</h3>
+
+        <p>Property Services in Sohna and Gurugram</p>
+
+        <p>Created as a Web Development Project</p>
+
+        <p>© 2026 RR Realtors</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        // Property Filter Function
+
+        function showProperties(type) {
+
+            let cards = document.querySelectorAll(".card");
+
+            cards.forEach(function(card) {
+
+                if (type == "all") {
+                    card.style.display = "block";
+                }
+
+                else if (card.classList.contains(type)) {
+                    card.style.display = "block";
+                }
+
+                else {
+                    card.style.display = "none";
+                }
+
+            });
+
+        }
+
+        // Contact Button Function
+
+        function contactUs() {
+
+            document.getElementById("contact").scrollIntoView();
+
+        }
+
+        // Contact Form Function
+
+        function sendMessage(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value;
+
+            alert("Thank you " + name + "! Your enquiry has been received.");
+
+        }
+
+    </script>
+
+</body>
+</html>
